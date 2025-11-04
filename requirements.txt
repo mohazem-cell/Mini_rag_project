@@ -1,0 +1,27 @@
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+nbformat>=4.2.0
+scikit-learn
+category-encoders
+missingno
+ydata-profiling
+setuptools
+ipywidgets
+xgboost
+optuna
+transformers==4.41.2
+sentence-transformers==2.7.0
+tokenizers==0.19.1
+PyPDF2 
+# gradio==4.44.0 
+gradio==4.44.1
+gradio_client 
+# torch
+
+# transformers==4.41.2
+# sentence-transformers==2.7.0
+# tokenizers==0.19.1
+# gradio==4.44.0
